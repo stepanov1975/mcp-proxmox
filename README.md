@@ -56,6 +56,8 @@ docker run -i --rm \
 
 ## Configuration
 
+For a Hermes-only surface limited to existing reads, guest VM/LXC start/shutdown/stop, and backup creation, see [the exact tool allowlist and verification procedure](docs/hermes-guest-backup-policy.md). This uses Hermes configuration rather than a server patch; it does not restrict direct MCP clients.
+
 The server is configured entirely through environment variables:
 
 | Variable | Required | Default | Description |
